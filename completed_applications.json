@@ -1,10 +1,200 @@
 [
     {
+        "application_number": 53,
+        "company": "Cushman and Wakefield",
+        "title": "Mechatronics and Robotics Technician",
+        "url": "https://cw.wd1.myworkdayjobs.com/en-US/External/userHome",
+        "location": "Maspeth",
+        "status": "submitted",
+        "submitted_at": "2026-12-17T12:06:44",
+        "notes": ""
+    },
+    {
+        "application_number": 52,
+        "company": "Quadrillion",
+        "title": "Software Engineering Intern",
+        "url": "https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05/application?utm_source=2KJMpg4zb3&src=LinkedIn",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-26T17:03:46",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 51,
+        "company": "Chainlink",
+        "title": "Research Intern",
+        "url": "https://jobs.ashbyhq.com/chainlink-labs/c71ed144-8eb4-4acf-9bf3-137b1b067ed8?src=LinkedIn",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-18T19:43:23",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 50,
+        "company": "Front Row",
+        "title": "IT Analyst - Corperate",
+        "url": "https://frontrowgroup.teamtailor.com/jobs/7677604-it-analyst-corporate?utm_source=LinkedIn",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T17:07:08",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 49,
+        "company": "Aquent",
+        "title": "QA/QC Specialist",
+        "url": "N/A",
+        "location": "Brooklyn, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T17:00:57",
+        "notes": "Quick Apply"
+    },
+    {
+        "application_number": 48,
+        "company": "Man Group",
+        "title": "Software Engineer",
+        "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4920204101?gh_src=oybj9ps2teu",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T16:58:21",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 47,
+        "company": "Brooksource",
+        "title": "GIS Project Specialist",
+        "url": "N/A",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T16:52:32",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 46,
+        "company": "IBM",
+        "title": "Associate Data Engineer",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=87015&src=SN_LinkedIn",
+        "location": "TBD",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T16:43:38",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 45,
+        "company": "fedstack",
+        "title": "Entry level engineer",
+        "url": "https://jobs.fedstack.com/jobs/a11Jw000006HxxtIAC",
+        "location": "New York, ",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T16:27:54",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 44,
+        "company": "beaconFire Inc",
+        "title": "Junior Java Full Stack developer",
+        "url": "N/A",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-12T16:11:42",
+        "notes": "Quick apply"
+    },
+    {
+        "application_number": 43,
+        "company": "Tennr",
+        "title": "Demo Engineer",
+        "url": "N/A",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-11T19:49:47",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 42,
+        "company": "City of New York",
+        "title": "Computer Associate - Software",
+        "url": "https://cityjobs.nyc.gov/job/computer-associate-software-in-manhattan-jid-44263",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-10T18:18:04",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 41,
+        "company": "MTA",
+        "title": "Software Specialist levels 1-4",
+        "url": "https://careers.mta.org/jobs/17546300-computer-specialist-software-levels-1-4-twu?tm_job=15210&tm_event=view&tm_company=47560&bid=56&__jvst=Job+Board&__jvsd=LinkedIn",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-10T18:00:32",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 40,
+        "company": "Clear",
+        "title": "Software Engineer, Infrastructure",
+        "url": "https://job-boards.greenhouse.io/clear/jobs/7901600?gh_src=3tbt1lfd1us",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-10T17:51:27",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 39,
+        "company": "Confido",
+        "title": "New Grad Software Engineer",
+        "url": "https://jobs.ashbyhq.com/confido/69c0e572-b2f4-442f-beb8-1240155c629e/application?utm_source=EnlGeB2A1o",
+        "location": "New York, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-10T17:44:20",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 38,
+        "company": "Flextrade",
+        "title": "Software developer client services",
+        "url": "https://careers.flextrade.com/o/software-developer-client-services-c/applied",
+        "location": "Great Neck, New York",
+        "status": "submitted",
+        "submitted_at": "2026-07-10T17:34:34",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 37,
+        "company": "General Intuition and medal",
+        "title": "Intern and new grads",
+        "url": "https://jobs.ashbyhq.com/generalintuition-medal/aaa8928d-7d07-4859-86c1-eb39c4c4cbd3/application?utm_source=LinkedInPaid",
+        "location": "New york, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-09T20:11:59",
+        "notes": "Applied through company site"
+    },
+    {
+        "application_number": 36,
+        "company": "flip",
+        "title": "software engineer",
+        "url": "N/A",
+        "location": "Brooklyn, NY",
+        "status": "submitted",
+        "submitted_at": "2026-07-03T18:01:03",
+        "notes": "Quick apply"
+    },
+    {
+        "application_number": 35,
+        "company": "Stealth Startup",
+        "title": "Software Engineer",
+        "url": "N/A",
+        "location": "",
+        "status": "submitted",
+        "submitted_at": "2026-06-30T19:42:06",
+        "notes": "Quick apply"
+    },
+    {
         "application_number": 34,
         "company": "Alexander Chapman",
         "title": "Software Engineer",
         "url": "N/A",
-        "location": "New York City\"",
+        "location": "New York City",
         "status": "submitted",
         "submitted_at": "2026-06-30T19:37:00",
         "notes": "Easy Apply"
